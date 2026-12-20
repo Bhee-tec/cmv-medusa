@@ -14,8 +14,12 @@
   "tasks": {
     "build": {
       "dependsOn": ["^build"],
-      "outputs": ["dist/**", ".next/**"]
-    },
+      "outputs": [
+            "dist/**",
+            ".next/**",
+            ".medusa/**"
+          ]
+  },
     "dev": {
       "cache": false,
       "persistent": true
